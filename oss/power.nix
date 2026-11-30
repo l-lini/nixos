@@ -9,6 +9,7 @@
   };
 
   imports = builtins.map (x: ./../os + x) [
+    /dafny.nix
     /home-manager.nix
     /java.nix
     /adb.nix

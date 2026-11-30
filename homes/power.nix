@@ -10,6 +10,7 @@
     builtins.map (x: ./../home/${x}) [
       /keyd.nix
       /swaylock.nix
+      /dafny.nix
     ]
     ++ [
       (import ./../home/sway.nix {
