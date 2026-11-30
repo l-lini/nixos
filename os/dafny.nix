@@ -1,5 +1,8 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = [ pkgs.dafny ];
+  environment.systemPackages = with pkgs; [
+    dafny
+    dotnet-sdk
+  ];
 }
