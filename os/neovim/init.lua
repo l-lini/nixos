@@ -36,7 +36,7 @@ cmp.setup({
 				nvim_lsp = 'λ',
 				luasnip = '⋗',
 				-- buffer = 'Ω',
-				-- path = '🖫',
+				-- path = 'path',
 			}
 
 			item.menu = menu_icon[entry.source.name]
@@ -141,7 +141,11 @@ vim.opt.ruler = false
 vim.keymap.set('n', '<leader>f', vim.lsp.buf.format)
 
 -- lsp
-vim.lsp.enable({ 'wgsl-analyzer', 'bash_ls', 'nil', 'hls', 'lua_ls', 'rust_analyzer' })
+vim.lsp.enable({ 'wgsl-analyzer', 'bash_ls', 'nil', 'hls', 'lua_ls', 'rust_analyzer', 'java_language_server' })
+-- vim.lsp.config('java_language_server', {
+-- 	cmd = { "wgsl-analyzer" },
+-- 	filetypes = { "wgsl" },
+-- })
 vim.lsp.config('wgsl-analyzer', {
 	cmd = { "wgsl-analyzer" },
 	filetypes = { "wgsl" },

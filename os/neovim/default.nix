@@ -45,5 +45,6 @@
     haskell-language-server
     bash-language-server
     wgsl-analyzer
+    java-language-server
   ];
 }
