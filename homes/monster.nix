@@ -4,6 +4,7 @@
   imports =
     builtins.map (x: ./../home/${x}) [
       /keyd.nix
+      /dafny.nix
     ]
     ++ [
       (import ./../home/sway.nix { })
