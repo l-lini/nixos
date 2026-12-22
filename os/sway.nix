@@ -15,7 +15,7 @@
     thunderbird
     qsynth
     prismlauncher
-    r2modman # TODO: workspace
+    gale
     prusa-slicer
     pavucontrol
     inkscape # TODO: workspace
