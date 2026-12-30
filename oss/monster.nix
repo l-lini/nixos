@@ -10,6 +10,7 @@
   imports = builtins.map (x: ./../os + x) [
     /adb.nix
     /dafny.nix
+    /java.nix
     /sudo.nix
     /keyd.nix
     /tmux.nix
