@@ -1,5 +1,5 @@
 { port }:
-{ username, pkgs-unstable, ... }:
+{ username, ... }:
 
 {
   users.users.${username}.extraGroups = [
@@ -7,7 +7,6 @@
   ];
   services.minecraft-server = {
     enable = true;
-    package = pkgs-unstable.minecraftServers.vanilla;
     eula = true;
     openFirewall = true;
     declarative = true;
