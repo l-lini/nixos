@@ -67,6 +67,7 @@
             type = "zfs_fs";
             options.mountpoint = "legacy";
             mountpoint = "/home";
+            options."com.sun:auto-snapshot" = "true";
           };
           # TODO: remove and switch to sops.nix
           "nixos/stay" = {
