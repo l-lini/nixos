@@ -279,7 +279,7 @@ in
       night = 2000;
     };
 
-    sunrise = "08:00";
+    sunrise = "06:00";
     sunset = "22:00";
   };
 
